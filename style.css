@@ -113,6 +113,12 @@ button:hover {
   background-color: #4a5c3a;
 }
 
-input:invalid {
-  border-color: red;
+input:valid:focus {
+  outline: none;
+  box-shadow: 0 0 5px green;
+}
+
+input:invalid:focus {
+  outline: none;
+  box-shadow: 0 0 5px red;
 }

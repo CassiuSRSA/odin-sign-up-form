@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./style.css" />
+    <script src="./script.js" defer></script>
+    <title>Odin: Sign Up Form</title>
+  </head>
+  <body>
+    <div class="sidebar">
+      <div class="title">
+      <img
+        src="./images/odin-lined.png"
+        alt="Desktop preview of the sign up form"
+      />
+      <h1>ODIN</h1>
+      </div>
+    </div>
+    <main>
+      <div class="intro">
+      <h2>
+        This is not a real online service! You know you need something like this
+        in your life to help you realize your deepest dreams. <br> Sign up now to
+        get started!
+      </h2>
+      <h2>You know you want to!</h2>
+      </div>
+      <form action="">
+        <div class="form-container">
+          <h3 class="form-heading">Let's do this!</h3>
+          <fieldset>
+           <div class="form-control">
+            <label for="firstname">First Name</label>
+            <input type="text" id="firstname" name="firstname" required/>
+            </div>
+             <div class="form-control">
+            <label for="lastname">Last Name</label>
+            <input type="text" id="lastname" name="lastname" required/>
+            </div>
+          </fieldset>
+          <fieldset>
+            <div class="from-control">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" required/>
+            </div>
+             <div class="form-control">
+            <label for="phone">Phone</label>
+            <input type="text" id="phone" name="phone" required/>
+            </div>
+          </fieldset>
+          <fieldset>
+            <div class="form-control">
+            <label for="password">Password</label>
+            <input type="password" id="password" name="password" required/>
+            </div>
+             <div class="form-control">
+            <label for="confirm-password">Confirm Password</label>
+          
+            <input type="password" id="confirm-password" name="confirm-password" required/>
+            </div>
+          </fieldset>
+        </div>
+        <div class="form-cta">
+        <button type="submit">Create Account</button>
+        <p>Already have an account? <a href="#">Log in</a></p>
+        </div>
+      </form>
+    </main>
+  </body>
+</html>
